@@ -13,7 +13,7 @@ I love everything about design, UI and UX, and what I enjoy most is turning comp
 
 - **[Git City](https://thegitcity.com)**: your GitHub profile as a building in a 3D city. First version made in a day, now 95k+ developers and 6k+ stars.
 - **[ZardUI](https://zardui.com)**: an open source UI library for Angular that I co-founded. 1.2k+ stars and 30+ contributors.
-- **[Ministrary](https://ministrary.com)**: church management software that I built. 8k+ users in 4 countries.
+- **Ministrary**: church management software that I built. 8k+ users in 4 countries.
 - **Mute All on Meet**: a Chrome extension to mute everyone at once on Google Meet. Made in a weekend, used by 150k people, then acquired.
 
 Want to chat? I'm on [X](https://x.com/samuelrizzondev) and [LinkedIn](https://www.linkedin.com/in/samuelrizzon). There's more at [samuelrizzon.dev](https://samuelrizzon.dev).

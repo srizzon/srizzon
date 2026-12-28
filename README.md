@@ -1,16 +1,15 @@
-<a href="https://samuelrizzon.dev"><img src="assets/header.svg" width="100%" alt="Samuel Rizzon. Product engineer. Founder of Git City. Building at Delphi."></a>
+<img src="assets/agent-line.svg" width="276" height="28" alt="Pixel agent laying a row of blocks">
 
-<img src="assets/built.svg" width="100%" alt="Things I built">
-<a href="https://thegitcity.com"><img src="assets/gitcity.svg" width="100%" alt="Git City: your GitHub as a 3D pixel city. 85K+ developers."></a>
-<a href="https://zardui.com"><img src="assets/zardui.svg" width="100%" alt="ZardUI: the shadcn/ui for Angular. 1.1K stars."></a>
-<a href="https://samuelrizzon.dev"><img src="assets/site.svg?v=2" width="100%" alt="My site, samuelrizzon.dev: every pixel laid by tiny agents."></a>
+Hey, I'm Samuel, a developer from Brazil.
 
-<a href="https://youtube.com/@samuelrizzondev"><img src="assets/youtube.svg" width="100%" alt="YouTube: AI and Claude Code in practice."></a>
+I learned to code in a technical course. Three months in, the teacher was splitting the board between me and the rest of the class. I haven't stopped building things since.
 
-<p align="center">
-<a href="https://samuelrizzon.dev"><img src="assets/btn-site.svg" height="48" alt="Site"></a>&nbsp;
-<a href="https://youtube.com/@samuelrizzondev"><img src="assets/btn-youtube.svg" height="48" alt="YouTube"></a>&nbsp;
-<a href="https://x.com/samuelrizzondev"><img src="assets/btn-x.svg" height="48" alt="X"></a>&nbsp;
-<a href="https://linkedin.com/in/samuelrizzon"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>&nbsp;
-<a href="https://instagram.com/samuelrizzondev"><img src="assets/btn-instagram.svg" height="48" alt="Instagram"></a>
-</p>
+I love everything about design, UI and UX, and what I enjoy most is turning complex interfaces into simple ones.
+
+Some things I made:
+
+- **[Git City](https://thegitcity.com)**: your GitHub profile as a building in a 3D city. I made the first version in a day, and now 95k+ developers have a building there.
+- **Mute All on Meet**: I couldn't mute everyone at once on Google Meet, so I made a Chrome extension in a weekend. 150k people used it, and it got acquired.
+- **[ZardUI](https://zardui.com)**: an open source UI library for Angular that I co-founded. 1.2k+ stars.
+
+Want to chat? I'm on [X](https://x.com/samuelrizzondev) and [LinkedIn](https://www.linkedin.com/in/samuelrizzon). There's more at [samuelrizzon.dev](https://samuelrizzon.dev).
